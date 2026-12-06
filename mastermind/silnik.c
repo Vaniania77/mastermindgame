@@ -1,3 +1,4 @@
+// Moduł generowania kodu
 #include <stdlib.h>
 #include <time.h>
 
