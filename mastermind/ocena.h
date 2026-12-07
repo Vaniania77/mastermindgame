@@ -3,11 +3,11 @@
 
 enum StatusCyfry
 {
-    NIETRAFIONA,
+    NIETRAFIONA,          //definicja stalych
     ZLE_MIEJSCE,
     DOBRE_MIEJSCE
 };
 
-int ocenRuch(int kod[], int proba[], enum StatusCyfry statusy[]);
+int ocenRuch(int kod[], int proba[], enum StatusCyfry statusy[]);        //deklaracja funkcji
 
 #endif
