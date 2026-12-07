@@ -10,11 +10,11 @@ static WORD kolorDlaStatusu(enum StatusCyfry status)
 {
     switch(status)
     {
-        case DOBRE_MIEJSCE:
+        case DOBRE_MIEJSCE:   #prawidlowa cyfra i wlasciwa pozycja
             return FOREGROUND_GREEN | FOREGROUND_INTENSITY;
-        case ZLE_MIEJSCE:
+        case ZLE_MIEJSCE:   #prawidlowa cyfra i niewlasciwe miejsce
             return FOREGROUND_RED | FOREGROUND_GREEN | FOREGROUND_INTENSITY;
-        case NIETRAFIONA:
+        case NIETRAFIONA:   #nieprawidlowa cyfra
         default:
             return FOREGROUND_RED | FOREGROUND_INTENSITY;
     }
