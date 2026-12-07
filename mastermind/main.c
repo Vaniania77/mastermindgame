@@ -72,7 +72,7 @@ int main()
 
             if(i < 3)
             {
-                printf(" ");
+                printf(" ");         //spacja pomiedzy cyframi
             }
         }
         printf("\n");
