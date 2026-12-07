@@ -1,8 +1,9 @@
-int ocenRuch(int kod[], int proba[], enum StatusCyfry statusy[])
+int ocenRuch(int kod[], int proba[], enum StatusCyfry statusy[])        //przyjmuje 3 tablice i zwraca liczbe prawidlowych pozycji
 {
-    int trafienia = 0;
-    int wykorzystane[4] = {0};
+    int trafienia = 0;                   //licznik prawidlowo odgadnietych pozycji
+    int wykorzystane[4] = {0};            //tablice iformujaca, ktore cyfru zostaly dopasowane
 
+    //sprawdzanie wlasciwych pozycji
     for(int i = 0; i < 4; i++)
     {
         if(kod[i] == proba[i])
@@ -17,6 +18,7 @@ int ocenRuch(int kod[], int proba[], enum StatusCyfry statusy[])
         }
     }
 
+    //sprawdzanie zlych pozycji
     for(int i = 0; i < 4; i++)
     {
         if(statusy[i] == DOBRE_MIEJSCE)
